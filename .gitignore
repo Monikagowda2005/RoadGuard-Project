@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Pytest cache
+.pytest_cache/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Temporary training checkpoint
+runs/helmet/train/weights/last.pt
