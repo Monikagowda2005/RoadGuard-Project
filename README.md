@@ -311,6 +311,14 @@ The project is organized into three chapter milestones:
 
 Each tag identifies the corresponding completed chapter commit.
 
+## Chapter-wise Submission
+
+| Chapter | Description | Access Chapter |
+|---|---|---|
+| Chapter 1 | Data Exploration and Baseline | [View Chapter 1](https://github.com/Monikagowda2005/RoadGuard-Project/tree/ch01) |
+| Chapter 2 | YOLO Conversion, Training and Evaluation | [View Chapter 2](https://github.com/Monikagowda2005/RoadGuard-Project/tree/ch02) |
+| Chapter 3 | Compliance Reporting and Testing | [View Chapter 3](https://github.com/Monikagowda2005/RoadGuard-Project/tree/ch03) |
+
 ## 12. Conclusion
 
 RoadGuard demonstrates the application of deep learning and computer vision for automated helmet detection and compliance analysis.
