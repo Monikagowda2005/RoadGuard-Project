@@ -1,0 +1,4 @@
+Metric,Before Fine-tuning,After Fine-tuning
+Model,Pretrained YOLOv8n,Fine-tuned YOLOv8n
+Helmet-specific classes,0,2
+mAP50 (%),0.00,84.06
