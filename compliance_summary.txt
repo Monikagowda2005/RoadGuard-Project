@@ -1,0 +1,12 @@
+
+ROADGUARD - HELMET COMPLIANCE SUMMARY
+---------------------------------------------
+Total images processed       : 150
+Total detected riders        : 306
+Riders wearing helmets       : 201
+Riders without helmets       : 105
+Overall helmet compliance    : 65.69%
+Images with no riders        : 1
+Fully compliant images       : 94
+Images with helmet violations: 55
+---------------------------------------------
