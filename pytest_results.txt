@@ -1,0 +1,36 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.16, pytest-8.4.2, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /kaggle/working
+plugins: anyio-4.15.1, langsmith-0.14.12, platformdirs-4.13.5, typeguard-4.6.0
+collecting ... collected 27 items
+
+tests/test_pipeline.py::test_valid_conversion PASSED                     [  3%]
+tests/test_pipeline.py::test_invalid_x_coordinates PASSED                [  7%]
+tests/test_pipeline.py::test_invalid_y_coordinates PASSED                [ 11%]
+tests/test_pipeline.py::test_zero_width PASSED                           [ 14%]
+tests/test_pipeline.py::test_out_of_range_coordinates PASSED             [ 18%]
+tests/test_pipeline.py::test_yaml_configuration PASSED                   [ 22%]
+tests/test_pipeline.py::test_model_exists PASSED                         [ 25%]
+tests/test_pipeline.py::test_model_loading PASSED                        [ 29%]
+tests/test_pipeline.py::test_helmet_count PASSED                         [ 33%]
+tests/test_pipeline.py::test_no_helmet_count PASSED                      [ 37%]
+tests/test_pipeline.py::test_mixed_count PASSED                          [ 40%]
+tests/test_pipeline.py::test_compliance_calculation PASSED               [ 44%]
+tests/test_pipeline.py::test_full_compliance PASSED                      [ 48%]
+tests/test_pipeline.py::test_no_compliance PASSED                        [ 51%]
+tests/test_pipeline.py::test_zero_riders PASSED                          [ 55%]
+tests/test_pipeline.py::test_fixture_images PASSED                       [ 59%]
+tests/test_pipeline.py::test_fixture_inference[helmet_1.png] PASSED      [ 62%]
+tests/test_pipeline.py::test_fixture_inference[helmet_2.png] PASSED      [ 66%]
+tests/test_pipeline.py::test_fixture_inference[helmet_3.png] PASSED      [ 70%]
+tests/test_pipeline.py::test_fixture_inference[no_helmet_1.png] PASSED   [ 74%]
+tests/test_pipeline.py::test_fixture_inference[no_riders.png] PASSED     [ 77%]
+tests/test_pipeline.py::test_csv_columns PASSED                          [ 81%]
+tests/test_pipeline.py::test_csv_row_count PASSED                        [ 85%]
+tests/test_pipeline.py::test_csv_data_consistency PASSED                 [ 88%]
+tests/test_pipeline.py::test_summary PASSED                              [ 92%]
+tests/test_pipeline.py::test_worst_five PASSED                           [ 96%]
+tests/test_pipeline.py::test_save_report PASSED                          [100%]
+
+============================== 27 passed in 4.06s ==============================
