@@ -11,4 +11,3 @@ __pycache__/
 
 # Temporary training checkpoint
 runs/helmet/train/weights/last.pt
-predicted/
